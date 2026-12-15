@@ -26,6 +26,10 @@ The platform combines machine learning techniques and rule-based detection metho
 - Plotly
 - SQLite (optional)
 
+## Live Demo
+
+https://fraudguard-ai-hansika.streamlit.app/ 
+
 ## Dataset
 
 The initial transaction fraud detection model uses the publicly available Credit Card Fraud Detection dataset from Kaggle.
