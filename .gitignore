@@ -1,0 +1,28 @@
+
+# Dataset files
+data/
+*.csv
+*.zip
+
+# Trained models
+models/
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
