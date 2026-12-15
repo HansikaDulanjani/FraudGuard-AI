@@ -1,7 +1,7 @@
 
-# ==============================
+# ==========================================
 # FraudGuard AI - Git Ignore
-# ==============================
+# ==========================================
 
 # Dataset files
 data/
@@ -9,8 +9,12 @@ data/
 *.zip
 
 # Trained machine learning models
-models/
-*.pkl
+# Keep the two required FraudGuard AI model files
+models/*
+!models/fraud_detection_model.pkl
+!models/feature_columns.pkl
+
+# Other model artifacts
 *.pickle
 *.joblib
 
