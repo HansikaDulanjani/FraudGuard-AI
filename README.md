@@ -34,8 +34,8 @@ Dataset: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
 ## Project Status
 
-Under development – Initial MVP.
+Under development - Initial MVP.
 
 ## Disclaimer
 
-This project is developed for educational and demonstration purposes. Fraud detection results should be reviewed by responsible analysts and should not be treated as definitive proof of fraudulent activity.
+This project is developed as MVP. Fraud detection results should be reviewed by responsible analysts and should not be treated as definitive proof of fraudulent activity.
