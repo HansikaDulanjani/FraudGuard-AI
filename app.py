@@ -716,6 +716,7 @@ elif page == "Transaction Analysis":
         )
 
 
+
 # =========================================================
 # ABOUT PAGE
 # =========================================================
@@ -727,31 +728,38 @@ elif page == "About":
         "Intelligent fraud detection and financial risk monitoring."
     )
 
+    # -----------------------------------------------------
+    # OUR PLATFORM
+    # -----------------------------------------------------
+
     st.markdown("""
     <div class="section-card">
         <h3>Our Platform</h3>
-
         <p>
-        FraudGuard AI is an intelligent fraud detection and risk
-        monitoring platform designed to help identify potentially
-        suspicious financial transactions through machine learning
-        and analytical techniques.
+            FraudGuard AI is an intelligent fraud detection and risk
+            monitoring platform designed to help identify potentially
+            suspicious financial transactions through machine learning
+            and analytical techniques.
         </p>
-
         <p>
-        The platform analyses transaction characteristics,
-        estimates fraud probabilities and generates risk scores
-        to support financial monitoring and investigation.
+            The platform analyses transaction characteristics,
+            estimates fraud probabilities and generates risk scores
+            to support financial monitoring and investigation.
         </p>
     </div>
     """, unsafe_allow_html=True)
+
+    st.write("")
+
+    # -----------------------------------------------------
+    # CORE CAPABILITIES
+    # -----------------------------------------------------
 
     st.subheader("Core Capabilities")
 
     col1, col2 = st.columns(2)
 
     with col1:
-
         feature_card(
             "Machine Learning Detection",
             "A trained Random Forest model analyses credit card "
@@ -765,7 +773,6 @@ elif page == "About":
         )
 
     with col2:
-
         feature_card(
             "Analytical Dashboard",
             "Visual summaries and interactive charts help analysts "
@@ -777,6 +784,12 @@ elif page == "About":
             "Exportable results support further investigation "
             "and informed decision-making."
         )
+
+    st.write("")
+
+    # -----------------------------------------------------
+    # TECHNOLOGY STACK
+    # -----------------------------------------------------
 
     st.subheader("Technology Stack")
 
@@ -800,6 +813,12 @@ elif page == "About":
         hide_index=True
     )
 
+    st.write("")
+
+    # -----------------------------------------------------
+    # RISK CLASSIFICATION
+    # -----------------------------------------------------
+
     st.subheader("Risk Classification")
 
     risk_col1, risk_col2, risk_col3 = st.columns(3)
@@ -812,6 +831,12 @@ elif page == "About":
 
     with risk_col3:
         st.error("HIGH RISK\n\n70–100")
+
+    st.write("")
+
+    # -----------------------------------------------------
+    # PLATFORM DISCLAIMER
+    # -----------------------------------------------------
 
     st.info(
         "FraudGuard AI is a decision-support prototype. "
