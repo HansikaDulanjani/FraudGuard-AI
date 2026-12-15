@@ -1,28 +1,55 @@
 
+# ==============================
+# FraudGuard AI - Git Ignore
+# ==============================
+
 # Dataset files
 data/
 *.csv
 *.zip
 
-# Trained models
+# Trained machine learning models
 models/
 *.pkl
+*.pickle
 *.joblib
 
-# Python cache
+# Python cache files
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Virtual environment
-venv/
+# Virtual environments
 .venv/
+venv/
+env/
 
-# IDE
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE settings
 .vscode/
+.idea/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
-# System files
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
